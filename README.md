@@ -14,12 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-i AM INDEED https://github.com/pt-fandom 'S OWN MARTYN
+
 <img width="736" height="461" alt="Martyn (2)" src="https://github.com/user-attachments/assets/5abd7ea0-09f7-4311-b7cf-87657a1f2a9b" />
 
 
 
 AY UP!! 
+
+I am indeed https://github.com/pt-fandom 's own Martyn xD
 
 I have no idea how to code....
 
