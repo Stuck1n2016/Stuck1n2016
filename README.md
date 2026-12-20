@@ -14,5 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<img width="291" height="209" alt="image" src="https://github.com/user-attachments/assets/729b48c9-34c3-4b7c-a6c0-91e5684312a1" />
+<img width="291" height="209" alt="image" src="https://github.com/user-attachments/assets/0ba0a9db-fd21-436c-a30b-06788001cf8a" />
+
+
+
 AY UP! {how tf do i code}
