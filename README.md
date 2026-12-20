@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<img width="736" height="736" alt="Martyn and his spyglass!! STOP TURNING COMMENTS OFF WAHHHH (1)" src="https://github.com/user-attachments/assets/1e09b5bc-55a5-4046-9190-3608a71d88c6" />
+<img width="73" height="32" alt="image" src="https://github.com/user-attachments/assets/b1c51a82-b006-4e14-8eed-66d45a3d5563" />
 
 
 
