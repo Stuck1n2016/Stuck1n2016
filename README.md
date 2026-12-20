@@ -18,11 +18,13 @@ Here are some ideas to get you started:
 
 
 
+AY UP!! 
+I have no idea how to code....
+But er I am a very big Martyn fan xD
+My fave life series seasons are limited life and final life :3
+I also love Pan!smp 
+Have a lovely night/day!!!
+MERRY CHRISTMAHAS!
 
 
-
-
-
-
-<img width="73" height="32" alt="image" src="https://github.com/user-attachments/assets/e593ce74-7ffa-4c48-8b9c-a3fa1c8672d5" />
 
