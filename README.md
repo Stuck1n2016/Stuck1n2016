@@ -33,7 +33,7 @@ I defo dont ike martyn...
 
 My fave life series seasons are limited life and final life :3
 
-I also love Pan!smp 
+I also love Pan!smp and I LOOOOOOVVEEEE Dungeon delivery!1!
 
 I am ALWAYS c + h and looking for chat no matter my status!!
 
