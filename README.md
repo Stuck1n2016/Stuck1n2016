@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **Stuck1n2016/Stuck1n2016** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,7 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<img width="291" height="209" alt="image" src="https://github.com/user-attachments/assets/0ba0a9db-fd21-436c-a30b-06788001cf8a" />
+<img width="736" height="736" alt="Martyn and his spyglass!! STOP TURNING COMMENTS OFF WAHHHH" src="https://github.com/user-attachments/assets/12b290be-9109-4709-9fa0-023ba11a8f80" />
+
 
 
 
