@@ -21,17 +21,23 @@ Here are some ideas to get you started:
 NOT MY ART!!!! {Creds in pic}
 
 
-AY UP!! 
+AY UP!! {read on for xtra info etc >:3}
 
 I am indeed https://github.com/pt-fandom 's own Martyn xD
 
 I have no idea how to code....
 
-But er I am a very big Martyn fan xD
+PRETTY PLEASE COLOUR MY TREE!🎄
+
+I defo dont ike martyn...
 
 My fave life series seasons are limited life and final life :3
 
 I also love Pan!smp 
+
+I am ALWAYS c + h and looking for chat no matter my status!!
+
+if I dont respond w2i!1
 
 Have a lovely night/day!!!
 
