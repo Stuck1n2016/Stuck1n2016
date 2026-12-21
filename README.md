@@ -21,8 +21,7 @@ Here are some ideas to get you started:
 NOT MY ART!!!! {Creds in pic}
 
 
-AY UP!! {read on for xtra info etc >:3}    <img width="736" height="736" alt="mini pan!nobody-Photoroom" src="https://github.com/user-attachments/assets/5ffa3f86-f840-4fb0-8fd1-2cc740457821" />
-
+AY UP!! {read on for xtra info etc >:3} 
 
        I am indeed https://github.com/pt-fandom 's own Martyn xD  
 
