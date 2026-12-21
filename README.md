@@ -33,19 +33,19 @@ I defo dont like martyn...
 
 ✩°｡ ⋆⸜ 🎧✮ Mmmm decorate the night... ✩°｡ ⋆⸜ 🎧✮
 
-My fave life series seasons are limited life and final life :3
+My fave life series seasons are limited life and final life :3 
 
-I also love Pan!smp and I LOOOOOOVVEEEE Dungeon delivery!1!
+˖𓍢ִ໋❀.ೃ࿔ I also love Pan!smp and I LOOOOOOVVEEEE Dungeon delivery!1! ˖𓍢ִ໋❀.ೃ࿔
 
-NO.1 SHADOWROT AND TREEBARK SHIPPER!!
+NO.1 SHADOWROT AND TREEBARK SHIPPER!! ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
 
 I am ALWAYS c + h and looking for chat no matter my status!!
 
-if I dont respond w2i!1
+if I dont respond w2i!1 ⋆˙⟡ —
 
-Have a lovely night/day!!!
+Have a lovely night/day!!! ⊹₊｡ꕤ˚₊⊹
 
-MERRY CHRISTMAHAS!
+‧₊˚🎄✩ ₊˚🦌⊹♡ MERRY CHRISTMAHAS! ⋆꙳•̩̩͙❅*̩̩͙‧͙ ‧͙*̩̩͙❆ ͙͛ ˚₊⋆
 
 
 
