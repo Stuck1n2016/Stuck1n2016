@@ -23,7 +23,7 @@ NOT MY ART!!!! {Creds in pic}
 
 AY UP!! {read on for xtra info etc >:3} 
 
-       I am indeed https://github.com/pt-fandom 's own Martyn xD  
+I am indeed https://github.com/pt-fandom 's own Martyn xD  
 
 I have no idea how to code....
 
