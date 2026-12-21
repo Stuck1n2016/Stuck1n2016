@@ -35,6 +35,8 @@ My fave life series seasons are limited life and final life :3
 
 I also love Pan!smp and I LOOOOOOVVEEEE Dungeon delivery!1!
 
+NO.1 SHADOWROT AND TREEBARK SHIPPER!!
+
 I am ALWAYS c + h and looking for chat no matter my status!!
 
 if I dont respond w2i!1
