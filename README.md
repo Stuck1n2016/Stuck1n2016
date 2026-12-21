@@ -21,19 +21,17 @@ Here are some ideas to get you started:
 NOT MY ART!!!! {Creds in pic}
 
 
-   𐀴      ᯄ
- 
-  = ͚ -   ̫ - =
-   
-     ᐡ      ᐡ    AY UP!! {read on for xtra info etc >:3} 
+꒰ᐢ. .ᐢ꒱₊˚⊹AY UP!! {read on for xtra info etc >:3}₊˚⊹꒰ᐢ. .ᐢ꒱
 
-I am indeed https://github.com/pt-fandom 's own Martyn xD  
+˚ʚ♡ɞ˚ I am indeed https://github.com/pt-fandom 's own Martyn xD ˚ʚ♡ɞ˚
 
 I have no idea how to code....
 
-PRETTY PLEASE COLOUR MY TREE!🎄
+PRETTY PLEASE COLOUR MY TREE!🎄.ᶻ 𝗓 𐰁 .ᐟ
 
-I defo dont like martyn...
+I defo dont like martyn... 
+
+✩°｡ ⋆⸜ 🎧✮ Mmmm decorate the night... ✩°｡ ⋆⸜ 🎧✮
 
 My fave life series seasons are limited life and final life :3
 
