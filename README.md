@@ -15,8 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img width="204" height="228" alt="pony-town-MERRY CHRISTMAHAS 🎨my🎄 c + h-dance-sit-2-blinking-padded-toy66-4x" src="https://github.com/user-attachments/assets/faf6b972-3615-4895-9f9b-0ead45629304" />
-
 
 <img width="736" height="461" alt="Martyn (2)" src="https://github.com/user-attachments/assets/5abd7ea0-09f7-4311-b7cf-87657a1f2a9b" />
 
@@ -48,7 +46,8 @@ if I dont respond w2i!1 ⋆˙⟡ —
 
 Have a lovely night/day!!! ⊹₊｡ꕤ˚₊⊹
 
-‧₊˚🎄✩ ₊˚🦌⊹♡ MERRY CHRISTMAHAS! ⋆꙳•̩̩͙❅*̩̩͙‧͙ ‧͙*̩̩͙❆ ͙͛ ˚₊⋆
+‧₊˚🎄✩ ₊˚🦌⊹♡ MERRY CHRISTMAHAS! ⋆꙳•̩̩͙❅*̩̩͙‧͙ ‧͙*̩̩͙❆ ͙͛ ˚₊⋆  <img width="240" height="272" alt="pony-town-MERRY CHRISTMAHAS 🎨my🎄 c + h-dance move 7-blinking-padded-toy66-4x" src="https://github.com/user-attachments/assets/7f628dbb-4801-4fd8-923b-4138444e6270" />
+
 
 
 
