@@ -46,6 +46,6 @@ if I dont respond w2i!1 ⋆˙⟡ —
 
 Have a lovely night/day!!! ⊹₊｡ꕤ˚₊⊹
 
-‧₊˚🎄✩ ₊˚🦌⊹♡ MERRY CHRISTMAHAS! ⋆꙳•̩̩͙❅*̩̩͙‧͙ ‧͙*̩̩͙❆ ͙͛ ˚₊⋆ <img width="240" height="272" alt="pony-town-MERRY CHRISTMAHAS 🎨my🎄 c + h-dance move 7-blinking-bg-padded-toy66-4x" src="https://github.com/user-attachments/assets/01beb42c-47a8-4373-8ef2-e1d0aeaba892" />
+ִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐°🥂⋆ hAHAppy new yearz!1 .ೃ🍾࿔*:･ <img width="240" height="272" alt="pony-town-MERRY CHRISTMAHAS 🎨my🎄 c + h-dance move 7-blinking-bg-padded-toy66-4x" src="https://github.com/user-attachments/assets/01beb42c-47a8-4373-8ef2-e1d0aeaba892" />
 
 
