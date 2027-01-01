@@ -25,27 +25,8 @@ NOT MY ART!!!! {Creds in pic}
 <img width="320" height="64" alt="achievement (1)" src="https://github.com/user-attachments/assets/f513ed6b-de4c-4e78-93c8-9d7dba991bfe" />
 
 
-꒰ᐢ. .ᐢ꒱₊˚⊹AY UP!! {read on for xtra info etc >:3}₊˚⊹꒰ᐢ. .ᐢ꒱
+<img width="495" height="317" alt="image" src="https://github.com/user-attachments/assets/10b8cfc1-0cce-4137-8013-e38b65cfdd24" />
 
-˚ʚ♡ɞ˚ I am indeed  [pt fandom](https://github.com/pt-fandom)'s own Martyn inthelittlewoods xD ˚ʚ♡ɞ˚
-
-I have no idea how to code....
-
-I defo dont like martyn... 
-
-✩°｡ ⋆⸜ 🎧✮ Mmmm decorate the night... ✩°｡ ⋆⸜ 🎧✮
-
-My fave life series seasons are limited life and final life :3 
-
-˖𓍢ִ໋❀.ೃ࿔ I also love Pan!smp and I LOOOOOOVVEEEE Dungeon delivery!1! ˖𓍢ִ໋❀.ೃ࿔
-
-NO.1 SHADOWROT AND TREEBARK SHIPPER!! ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
-
-I am ALWAYS c + h and looking for chat no matter my status!!
-
-if I dont respond w2i!1 ⋆˙⟡ —
-
-Have a lovely night/day!!! ⊹₊｡ꕤ˚₊⊹
 
 ִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐°🥂⋆ hAHAppy new yearz!1 .ೃ🍾࿔*:･ <img width="240" height="272" alt="pony-town-MERRY CHRISTMAHAS 🎨my🎄 c + h-dance move 7-blinking-bg-padded-toy66-4x" src="https://github.com/user-attachments/assets/01beb42c-47a8-4373-8ef2-e1d0aeaba892" />
 
