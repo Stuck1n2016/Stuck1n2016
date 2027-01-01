@@ -27,11 +27,9 @@ NOT MY ART!!!! {Creds in pic}
 
 ꒰ᐢ. .ᐢ꒱₊˚⊹AY UP!! {read on for xtra info etc >:3}₊˚⊹꒰ᐢ. .ᐢ꒱
 
-˚ʚ♡ɞ˚ I am indeed https://github.com/pt-fandom 's own Martyn xD ˚ʚ♡ɞ˚
+˚ʚ♡ɞ˚ I am indeed  [pt fandom](https://github.com/pt-fandom)'s own Martyn inthelittlewoods xD ˚ʚ♡ɞ˚
 
 I have no idea how to code....
-
-PRETTY PLEASE COLOUR MY TREE!🎄.ᶻ 𝗓 𐰁 .ᐟ
 
 I defo dont like martyn... 
 
